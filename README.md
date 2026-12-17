@@ -25,6 +25,7 @@
 ## 📄 Publications
 
 - **Physics-Informed Synthetic Pretraining for MFC Energy Forecasting (PIE-MFC)**. *Submitted.*
+- **Hybrid Digital Twins for Microbial Fuel Cell Systems in Microgravity: Combining Physical Models and Artificial Intelligence for Predictive Autonomous Control** (review). *Submitted to RSER, under review.*
 
 ## 🔬 A result from current work
 
@@ -40,11 +41,7 @@ In a simulator (no real data), my re-implementation of a DECAT-style test (not t
 
 </div>
 
-## 🔥 GitHub activity
-
 <div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=maryammahmoudi1993&hide_border=true" alt="GitHub contribution streak"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt=""/>
 
