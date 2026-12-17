@@ -24,7 +24,6 @@
 
 ## 📄 Publications
 
-- **Physics-Informed Synthetic Pretraining for MFC Energy Forecasting (PIE-MFC)**. *Submitted.*
 - **Hybrid Digital Twins for Microbial Fuel Cell Systems in Microgravity: Combining Physical Models and Artificial Intelligence for Predictive Autonomous Control** (review). *Submitted to RSER, under review.*
 
 ## 🔬 A result from current work
