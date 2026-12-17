@@ -2,12 +2,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Maryam%20Mahmoudi&fontSize=42&animation=fadeIn&fontAlignY=35&desc=PhD%20Student%20%40%20YunTech%20%7C%20Explainable%20AI%20for%20Healthcare&descAlignY=55&descSize=18" width="100%" alt="Maryam Mahmoudi"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=2E9EF7&center=true&vCenter=true&width=650&lines=Explainable+AI+for+healthcare;Brain+and+heart+signals;Trustworthy+evaluation+of+models;Backend+%2B+full-stack+AI+developer" alt="Research focus"/>
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maryam-mahmoudi-data-scientist/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MaryMahmoudiphd)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@maryxplains)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/maryammahmoudi1993)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=d3IAY40AAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-8049-464X)
 [![CV](https://img.shields.io/badge/CV-6E40C9?style=for-the-badge&logo=readthedocs&logoColor=white)](https://maryammahmoudi1993.github.io/cv/)
 
 </div>
@@ -22,21 +22,15 @@
 - 💻 Backend and full-stack AI developer
 - 🌐 I work in English and Persian (فارسی)
 
-## 🔭 Research and open work
+## 📄 Publications
 
-| Project | What it is |
-|---|---|
-| 🧪 [modality-attrib](https://github.com/maryammahmoudi1993/modality-attrib) | Can attribution methods tell a batch artifact from biology in multimodal models? (simulator results only) |
-| 📓 [xai-sketchbook](https://github.com/maryammahmoudi1993/xai-sketchbook) | Small experiments on explainable and trustworthy AI, public data |
-| 📊 [xai-global-vs-local](https://github.com/maryammahmoudi1993/xai-global-vs-local) | SHAP demo: global importance vs. individual explanations |
-| 📖 [Interpretable ML, Persian edition](https://github.com/maryammahmoudi1993/interpretable-machine-learning-persian-fa) | Persian translation of Christoph Molnar's book, 3rd ed. ([read online](https://maryammahmoudi1993.github.io/interpretable-machine-learning-persian-fa/)) |
+- **Physics-Informed Synthetic Pretraining for MFC Energy Forecasting (PIE-MFC)**. *Submitted.*
 
-## 🛠️ Engineering
+## 🔬 A result from current work
 
-| Project | What it is |
-|---|---|
-| 🤖 [SupportPilot-AI](https://github.com/maryammahmoudi1993/SupportPilot-AI) | Agentic customer support with RAG and human approval |
-| 📅 [appointment-booking-api-django](https://github.com/maryammahmoudi1993/appointment-booking-api-django) | Booking and business management platform (Django REST) |
+[![Detection rate of a planted batch confounder against its strength, for three methods](https://raw.githubusercontent.com/maryammahmoudi1993/modality-attrib/main/results/reports/detection_dd1954e0ac66.png)](https://github.com/maryammahmoudi1993/modality-attrib)
+
+In a simulator (no real data), my re-implementation of a DECAT-style test (not the official code) flags a planted batch artifact at lower strengths than Shapley or ablation. Proxy confounding is the hardest to detect. Details and limitations: [modality-attrib](https://github.com/maryammahmoudi1993/modality-attrib).
 
 ## ⚙️ Tech stack
 
